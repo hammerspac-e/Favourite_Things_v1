@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+<meta charset="UTF-8">
+<!-- <link rel="stylesheet" href="basic_style_doc.css"> -->
+<title>Some of My Favourite Things</title>
+</head>
+
+<style> /*Internal CSS*/
+
+body{
+margin: 0;
+height: 100vh;
+display: grid;
+grid-gap: 3px; /* can show gap at edge of screen */
+grid-template-columns: repeat(12, 1fr);
+grid-template-rows: repeat(7, 1fr);
+grid-template-areas:
+"a a a a a a  a b b c c c"
+"a a a a a a  a b b c c c"
+"a a a a a a  a d d d d d"
+"a a a a a a  a d d d d d"
+"a a a a a a  a d d d d d"
+"a a a a a a  a e f f f f"
+"a a a a a a  a e f f f f"
+}
+
+.lists{
+background: lightblue;
+/*grid-column: 1 / 7;
+grid-row: 1 / -1;*/
+grid-area: a;
+}
+
+.Fruits{
+background: pink;
+}
+
+.F1{
+grid-area: b;
+}
+
+.F2{
+grid-area: c;
+}
+
+.webpg_descript{
+grid-area: d;
+}
+
+.F3{
+grid-area: e;
+}
+
+.F4{
+grid-area: f;
+}
+
+
+</style>
+
+<body>
+
+<div class="lists"></div>
+
+<div class="Fruits F1"></div>
+<div class="Fruits F2"></div>
+<div class="Fruits webpg_descript"></div>
+<div class="Fruits F3"></div>
+<div class="Fruits F4"></div>
+
+
+<!-- <h1>Some of My Favourite Things</h1> 
+<p>This is a little website about some of my favourite things.</p>
+
+<h2>Fruits</h2>
+<p>Here are some of my favourite fruits, ranked from least to most favourite.</p> 
+
+<ol reversed class="list">
+<li>Honeydew</li>
+<li>Strawberry</li>
+<li>Banana</li>
+<li>Tamarind</li>
+<li>Mango</li>
+<li>Pomegranate</li>
+<li>Figs</li>
+<li>Mandarin Orange</li>
+<li>Tangerines</li>
+<li>Grapes</li>
+<li>Watermelon</li>
+<li>Pomelo</li>
+<li>Grape Tomato</li>
+<li>Tomato</li>
+</ol>
+
+<p>Edit: My good friends tell me there are some problems with this list. As promised, I have updated the list in order to reflect their invaluable inputs.</p>
+
+<h3>Updated List of My Favourite Fruits</h3>
+
+<ol reversed>
+<li>Strawberry</li>
+<li>Banana</li>
+<li>Tamarind</li>
+<li>Mango</li>
+<li>Pomegranate</li>
+<li>Figs</li>
+<li>Mandarin Orange</li>
+<li>Tangerines</li>
+<li>Grapes</li>
+<li>Watermelon</li>
+<li>Pomelo</li>
+<li>Grape Tomato</li>
+<li>Tomato</li>
+<li>Honeydew</li>
+</ol> 
+-->
+  
+
+</body>
+
+
+</html>
+

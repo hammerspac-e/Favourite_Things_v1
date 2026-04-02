@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<!-- <link rel="stylesheet" href="basic_style_doc.css"> -->
+
+<script src="Javascripts/h2_Fruits_javascript_doc.js" defer></script> <!-- w3schools on placing body element improves display speed, bc script interpretation slows down display-->
+
+<title>Some of My Favourite Things</title>
+
+<style> /*Internal CSS*/
+
+@font-face{
+font-family: OldNewspaperTypes;
+src: url('Fonts/oldnewspapertypes/OldNewspaperTypes.ttf');
+}
+
+@font-face{
+font-family:jsl_blackletter;
+src: url('Fonts/jsl_blackletter/JBLACK.TTF')
+}
+
+body{
+font-family: OldNewspaperTypes;
+background: #ff5f34 /*url("Images/rice-paper-2.png") repeat*/; /* orangered */
+color: red;
+margin: 0;
+display: flex;
+}
+
+.paper_bg{
+pointer-events: none;
+position: fixed;
+width: 100vw;
+height: 100vh;
+}
+
+.section:nth-child(1){
+/*border: 2px dashed blue; height is 100% on this one?... */
+}
+
+.section:nth-child(2){
+}
+
+.web_title{
+font-weight: bold;
+}
+
+.Fruits{
+font-size: 16rem;
+font-family: jsl_blackletter; 
+}
+
+.Fruits:hover{
+color: blue;
+cursor: pointer;
+}
+
+.Fruits:active{
+cursor: progress;
+}
+
+li{
+width: fit-content; /* Any limitations to use of this? */
+}
+
+li:hover{
+color: blue;
+zoom: 2;
+margin-left: 1.5rem; /* prevent overlap with letters in Fruits */
+font-weight: 800; /*normal = 400, bold = 700*/
+cursor: pointer;
+}
+
+li:active{
+color: mediumblue;
+zoom: 1.8rem;
+font-family: jsl_blackletter;
+cursor: progress;
+}
+
+.list{
+display: inline-block; /* element is only as wide as its widest text, but still not as wide as each individual text */
+}
+
+.p1{
+display: block;
+}
+
+.order_favs{
+font-weight: bold;
+display: inline;
+}
+
+/*#boundingRect{
+pointer-events: none;
+background: yellow;
+width: 100px;
+height: 100px;
+position: absolute;
+z-index: 2;
+opacity: 0.33;
+}*/
+
+</style>
+</head>
+
+<body>
+
+<!-- <div id="boundingRect"></div> -->
+
+<img class="paper_bg" src="Images/rice-paper-1500x860.png">
+
+<div class="section">
+<div class="web_descript web_title">Some of My Favourite Things</div> 
+<div class="web_descript">This is a little website about some of my favourite things.</div>
+<div class="Fruits">Fruits</div>
+</div>
+
+<div class="section">
+<div class="p1">Here are some of my favourite fruits, ranked from <div class="order_favs">least</div> to most <div class="order_favs">favourite</div>.</div>
+
+<ol reversed class="list">
+<li>Honeydew</li>
+<li>Strawberry</li>
+<li>Banana</li>
+<li>Tamarind</li>
+<li>Mango</li>
+<li>Pomegranate</li>
+<li>Figs</li>
+<li>Mandarin Orange</li>
+<li>Tangerines</li>
+<li>Grapes</li>
+<li>Watermelon</li>
+<li>Pomelo</li>
+<li>Golden Kiwi</li>
+<li>Grape Tomato</li>
+<li>Tomato</li>
+</ol>
+
+<p>Edit: My good friends tell me there are some problems with this list. As promised, I have updated the list in order to reflect their invaluable inputs.</p>
+
+<h3>Updated List of My Favourite Fruits</h3>
+
+<ol reversed>
+<li>Strawberry</li>
+<li>Banana</li>
+<li>Tamarind</li>
+<li>Mango</li>
+<li>Pomegranate</li>
+<li>Figs</li>
+<li>Mandarin Orange</li>
+<li>Tangerines</li>
+<li>Grapes</li>
+<li>Watermelon</li>
+<li>Pomelo</li>
+<li>Golden Kiwi</li>
+<li>Grape Tomato</li>
+<li>Tomato</li>
+<li>Honeydew</li>
+</ol> 
+</div> 
+
+</body>
+
+
+</html>
+

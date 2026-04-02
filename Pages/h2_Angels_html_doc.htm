@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+<meta charset="UTF-8">
+<!-- <link rel="stylesheet" href="basic_style_doc.css"> -->
+<title>Some of My Favourite Things</title>
+
+<!-- <script src="cursor.js"></script> -->
+<!-- <script src="h2_Angels_javscrpt_doc.js"></script> -->
+
+<style> /*using Internal CSS instead*/
+
+@font-face{
+font-family: jsl_blackletter; 
+src: url('Fonts/jsl_blackletter/JBLACK.TTF');
+}
+
+@font-face{
+font-family: wingDings2;
+src: url('Fonts/Wingdings_2.ttf');
+}
+
+body{
+display: grid;
+grid-template-columns: 1fr 3fr 1fr;
+margin: 0;
+background: black;
+}
+
+.section:nth-child(1){
+min-width: 250px; /*vw is 1351 px according to Computed html, must remove Inspect Docker!*/
+/*background: darkolivegreen;*/
+/*display: flex; allows Eva_lilith_transparent_png to scale according to browser dimensions on other computers without overlapping over text in webpg_descript */
+/*border: 2px solid white;*/
+}
+
+.section:nth-child(2){
+/*background: darkolivegreen;*/
+color: white;
+}
+
+.section:nth-child(3){
+background-image: url('Images/cursive_bg.png'); 
+}
+
+.spacing{
+display: flex;
+flex-direction: column; 
+text-align: center; /*not to be confused with justify-content or align-items*/
+}
+
+p{
+/*background: lightseagreen;*/
+margin: 0.5rem 0 2rem;
+padding: 0 2rem 0;
+}
+
+p:nth-child(1){
+margin-top: 3rem;
+}
+
+.webpg_sidebar{
+/*background: pink;
+width: fit-content;
+height: fit-content;*/
+position: sticky;
+top: 5rem;
+/*left: 10px;
+margin-right: 40px;*/ /*don't need left and margin-right anymore*/
+display: flex;
+}
+
+.angel_name{
+font-family: Papyrus, Fantasy;
+margin: 0;
+}
+
+.main_heading_area{
+/*display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+border: 2px dotted hotpink;*/
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 3rem 0 1.5rem; /*48px top 0px sides 24px bottom*/
+}
+
+.wing_img:nth-child(1){ 
+/*background: lightseagreen;*/
+transform: rotateY(180deg);
+width: 100%;
+overflow: hidden;
+}
+
+.wing_img:nth-child(2){
+/*background: blue;*/
+padding-left: 1.6rem;
+text-align: center;
+font-family: jsl_blackletter;
+font-size: 6rem;
+letter-spacing: 1.5rem;
+}
+
+.wing_img:nth-child(3){
+/*background: red;*/
+width: 100%;
+overflow: hidden;
+}
+
+.webpg_sidebar > img{ /*Eva_lilith_transparent.png*/
+/*background: yellow;*/
+width: 10.3rem; /*165px / (16px/1rem) = 10.3rem, will this scale better than px?*/ 
+height: 13.1rem;
+margin: 1rem 0 0 1rem;
+}
+
+.webpg_descript{
+color: white;
+/*border: 2px solid blue;*/
+margin: 5rem 0 0 8rem;
+font-size: 0.6rem;
+width: 6.4rem;
+position: absolute;
+z-index: 1;
+}
+
+.web_title{
+font: normal bold 0.7rem Times New Roman, Serif;
+}
+
+.contents{ /*table and dotted leaders by Reddit user ElCuntlngles, how does it work?*/
+  width: 100%;
+  border-collapse: collapse; 
+  border-spacing: 0;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+
+  td {
+    padding: 0;
+    background-color: black;
+    
+    &:last-child {
+      text-align: right;
+    }
+  }
+
+  tr {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+
+    &::before {
+      content: '';
+      position: absolute;
+      height: 1px;
+      width: 100%;
+      left: 0;
+      bottom: 3px;
+      border-bottom: 1px white dotted;
+      z-index: -1;
+    }
+  }
+}
+
+.Back{
+text-align: center;
+}
+
+a{
+color: blue;
+text-decoration: none;
+}
+
+a:hover{
+cursor: pointer;
+}
+
+a.Dictionary_url{
+color: white;
+}
+
+a.Dictionary_url:hover{
+font: italic normal 0.6em Lucida Handwriting, Cursive;
+/*text-decoration: underline;*/
+letter-spacing: 0.2rem;
+}
+
+.Eva_samplea01_transparent_png{
+display: block;
+margin: 4rem auto 4rem auto; /*centers img if display is block*/
+width: 200px;
+height: 120px;
+}
+
+td.webpg_name{
+font-family: wingDings2;
+}
+
+td.webpg_name:hover{
+color: red;
+cursor: pointer;
+} 
+
+td.normalFont{
+font-family: "Times New Roman", Times, serif;
+}
+
+/*CURSOR STYLE*/
+
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="section"><!-- section:nth-child(1) -->
+<div class="webpg_sidebar">
+<img id= "imgLilith" src="Images/Eva_lilith_transparent.png" alt="NGE Lilith speared on cross by Spear of Longinus">
+<div class="webpg_descript">
+<div class="web_title">Some of My Favourite Things</div><br>
+<div>This is a little website about some of my favourite things.</div>
+
+<table class="contents"><tbody>
+<tr> <td class="webpg_name">Sites</td> <td><a class="webpgNumb" href="h2_Websites_html_doc.htm" target="_self">&lt;10&gt;</a></td> </tr>
+<tr> <td class="webpg_name">Games</td> <td><a class="webpgNumb" href="h2_Games_html_doc.htm" target="_self">&lt;24&gt;</a></td> </tr>
+<tr> <td class="webpg_name normalFont">Fruits</td> <td><a class="webpgNumb" href="h2_Fruits_html_doc.htm" target="_self">&lt;37&gt;</a></td> </tr>
+<tr> <td class="webpg_name">Scenery</td> <td><a class="webpgNumb" href="h2_Scenery_html_doc.htm" target="_self">&lt;48&gt;</a></td> </tr>
+<tr> <td class="webpg_name">YTVids</td> <td><a class="webpgNumb" href="h2_YoutubeVideos_html_doc.htm" target="_self">&lt;59&gt;</a></td> </tr>
+<tr> <td class="webpg_name">Quotes</td> <td><a class="webpgNumb" href="h2_LinesFromFiction_html_doc.htm" target="_self">&lt;66&gt;</a></td> </tr>
+</tbody></table>
+
+<div class="Back"><a id="backToHomePg" href="../index.html" target="_self">&lt; ???? &gt;</a></div>
+</div> <!-- end of webpg_sidebar div -->
+</div>
+</div> 
+
+<div class="section"><!-- section:nth-child(2) -->
+
+<div class="main_heading_area">
+<img class="wing_img" src="Images/wing.png" alt="wing img">
+<div class="wing_img">Angels</div>
+<img class="wing_img" src="Images/wing.png" alt="wing img">
+</div>
+
+Here are some of the angels that I learned about recently from A Dictionary of Angels by Gustav Davidson, and think are pretty interesting. Read more about them in the book by the man himself <a class="Dictionary_url" href="https://ia800100.us.archive.org/13/items/ADictionaryOfAngels/A%20Dictionary%20of%20Angels.pdf" target="_blank">here.</a>
+
+<div class="spacing">
+<p class="angel_name">Adernahael</p><p>"this angel was given by God a magical formula, set down in an Ethiopian amulet, for the cure of colic and stomach trouble."</p>
+
+<p class="angel_name">Bagdial</p><p>"a corpulent angel in charge of issuing cards to recent arrivals in the lower Heavens, these cards entitling the holders of them to new 'bodies.'"</p>
+
+<p class="angel_name">Chairoum</p><p>"Chairoum is described as holding in his hand 'a rod of fire, and restraineth the superfluity of moisture that the earth be not overmuch wet.'"</p>
+
+<p class="angel_name">Duma</p><p>"the angel of silence and of the stillness of death."</p>
+
+<p class="angel_name">Ephemerae</p><p>"angels that lived only for a day or less, expiring right after they finished chanting the Te Deum."</p>
+
+<p class="angel_name">Focalor</p><p>"His special office or mission is to sink ships of war and slay men."</p>
+
+<p class="angel_name">Gazardiel</p><p>"'see to it that the sun rose every day at the right time and set at the right time."</p>
+
+<p class="angel_name">Hodniel</p><p>"an angel reputed to have the power of curing stupidity in man."</p>
+
+<p class="angel_name">Ioath</p><p>"By the power of Ioath's name, the demon Kurteel (who causes bowel pains) can be overcome."</p>
+
+<p class="angel_name">Joth</p><p>"a secret name of God which 'Jacob learned from the angel in the night of his wrestling, and by which he was delivered from the hands of his brother Esau.'"</p>
+
+<p class="angel_name">Kasdaye</p><p>"a fallen angel who teaches 'a variety of demonic practices, including abortion.'"</p>
+
+<p class="angel_name">Lucifer</p><p>"erroneously equated with the fallen angel (Satan) due to a misreading of Isaiah 14:12: 'How art thou fallen from heaven, O Lucifer, son of the morning,' an apostrophe applied to Nebuchadnezzar, king of Babylon"</p>
+
+<p class="angel_name">Mikael</p><p>"an angel who influences the decisions of monarchs, nobles and governors; also useful in uncovering conspiracies against states."</p>
+
+<p class="angel_name">Nogah</p><p>"'stands above the sun in summer to cool the earth.'"</p>
+
+<p class="angel_name">Omael</p><p>"an angel who multiplies species, perpetuates races, influences chemists, etc....Whether Omael is fallen or still upright is difficult to determine from the data available. He seems to operate in both domains"</p>
+
+<p class="angel_name">Psychopompoi</p><p>"soul-escorting angels"</p>
+
+<p class="angel_name">Qasfiel</p><p>"In ancient Hebrew charms, Qasfiel is invoked to drive away enemies by tying the charm, written in bird's blood, to the foot or wing of a dove and then bidding the dove to fly away. If it flies away, that is a sign that the enemy is in flight also."</p>
+
+<p class="angel_name">Rehael</p><p>"He rules over health and longevity, and inspires respect for one's parents."</p>
+
+<p class="angel_name">Sandalphon</p><p>"He is said also, by cabalists, to be instrumental in bringing about the differentiation of sex in the embryo"</p>
+
+<p class="angel_name">Tarfiel</p><p>"an angel invoked to cure stupidity."</p>
+
+<p class="angel_name">Uvall</p><p>"His office is to procure the love of women at the behest of invocants. He speaks Egyptian 'but not perfectly,' according to Waite, The Lemegeton."</p>
+
+<p class="angel_name">Vassago</p><p>"a 'good spirit' invoked to discover a woman's deepest secret."</p>
+
+<p class="angel_name">Wormwood</p><p>"In another piece of fiction-- The Screwtape Letters by C.S.Lewis-- Wormwood (to whom the Letters are addressed) is a 'junior devil on earth' and a nephew of Screwape (the latter being, according to Lewis, an 'important official in His Satanic Majesty's "Lowerarchy."'"</p>
+
+<p class="angel_name">Xaphan</p><p>"When Satan and his angels rebelled, Xaphan joined them. Warmly welcomed because of his inventive mind, he suggested to the rebels that they set fire to Heaven; but, before the idea could be carried out, Xaphan and his colleagues were hurled to the bottom of the abyss, where Xaphan is (and presumably will be) forever engaged in fanning the embers in the furnaces. His emblem is a pair of bellows."</p>
+
+<p class="angel_name">Yaasriel</p><p>"an angel in Jewish legend who is in charge of the '70 holy pencils.'"</p>
+
+<p class="angel_name">Zadkiel</p><p>"is ascribed, by some writers, the act of holding back Abraham's arm when the patriarch was about to sacrifice his son Isaac"</p>
+</div> <!-- class="spacing" --> 
+
+<img class="Eva_samplea01_transparent_png" src="Images/Eva_samplea01_transparent.png" alt="NGE Adam encased">
+</div>
+
+<div class="section"></div>
+
+
+<script>
+
+//VARIABLES, RUN THESE LINES FIRST
+
+const hover_webpg_name = document.querySelectorAll('.webpg_name'); //do not use document.getElementsByClassName(), this is obsolete according to caniuse
+
+const click_webpg_name = document.querySelectorAll('.webpg_name'); 
+
+const backToHomePgEl = document.getElementById('backToHomePg');
+
+const normalFontCl = document.querySelector('.normalFont'); //querySelector('.normalFont').style.fontFamily returns nothing
+
+const normalFontCompStyle = window.getComputedStyle(normalFontCl); 
+
+const click_webpgNumb = document.querySelectorAll('.webpgNumb');
+
+let imgLilithEl = document.getElementById('imgLilith');
+
+backToHomePgClicked();
+
+someWebpgNameClicked();
+
+someWebpgNumbClicked()
+
+
+//METHODS
+
+hover_webpg_name.forEach(function(webpg_name){ //don't add . before webpg_name
+webpg_name.addEventListener('mouseenter', changeImgTo);
+webpg_name.addEventListener('mouseleave', changeImgBack);
+});
+
+backToHomePgEl.addEventListener('mousedown', () => { 
+sessionStorage.setItem('backToHomePgItem','clicked');
+backToHomePgClicked();
+//console.log(sessionStorage.getItem('backToHomePgItem'));
+});
+
+click_webpg_name.forEach((webpg_name) => { //trying out arrow function
+webpg_name.addEventListener('click', () => {
+if (webpg_name.textContent === 'Sites'){
+sessionStorage.setItem('clickedSites', 'yes0');
+} else if (webpg_name.textContent === 'Games'){
+sessionStorage.setItem('clickedGames', 'yes1');
+} else if (webpg_name.textContent === 'Scenery'){
+sessionStorage.setItem('clickedScenery', 'yes3');
+} else if (webpg_name.textContent === 'YTVids'){
+sessionStorage.setItem('clickedYTVids', 'yes4');
+} else if (webpg_name.textContent === 'Quotes'){
+sessionStorage.setItem('clickedQuotes', 'yes5');
+}
+someWebpgNameClicked();
+});
+});
+
+click_webpgNumb.forEach((webpgNumb, index) => {
+webpgNumb.addEventListener('click', (event) => {
+
+if (webpgNumb.textContent === '<37>'){
+sessionStorage.setItem('clickedPg37', 'yes2');
+confirm("The Fruits page may be updated in the future. You are viewing an earlier version of the Fruits page.");
+} else { 
+event.preventDefault(); //why is event used here?
+alert("\nOops! This web page is still under construction.\n\nSorry about that, really.");
+if (webpgNumb.textContent === '<10>'){
+sessionStorage.setItem('clickedPg10', 'yes0');
+} else if (webpgNumb.textContent === '<24>'){
+sessionStorage.setItem('clickedPg24', 'yes1');
+} /*else if (webpgNumb.textContent === '<37>'){
+sessionStorage.setItem('clickedPg37', 'yes2');
+}*/ else if (webpgNumb.textContent === '<48>'){ 
+sessionStorage.setItem('clickedPg48', 'yes3');
+} else if (webpgNumb.textContent === '<59>'){
+sessionStorage.setItem('clickedPg59', 'yes4');
+} else if (webpgNumb.textContent === '<66>'){
+sessionStorage.setItem('clickedPg66', 'yes5');
+}}
+
+someWebpgNumbClicked();
+
+});
+});
+
+//FUNCTIONS
+
+function changeImgTo(){
+imgLilithEl.src = 'Images/Eva_lilith_transparent_red.png';
+}
+
+function changeImgBack(){
+imgLilithEl.src = 'Images/Eva_lilith_transparent.png'; 
+}
+
+function backToHomePgClicked(){
+if (sessionStorage.getItem('backToHomePgItem') === 'clicked'){
+backToHomePgEl.style.color = 'darkblue';
+backToHomePgEl.textContent = "< Back >";
+console.log("log back");
+} else {
+backToHomePgEl.textContent = "< ???? >";
+console.log("log ????");
+}
+}
+
+function someWebpgNameClicked(){
+
+if (sessionStorage.getItem('clickedSites') === 'yes0'){ //won't run all statements when in else-if statements
+click_webpg_name[0].style.fontFamily = normalFontCompStyle.getPropertyValue('font-family');
+click_webpg_name[0].textContent = "Websites"; 
+} if (sessionStorage.getItem('clickedGames') === 'yes1'){ 
+click_webpg_name[1].style.fontFamily = normalFontCompStyle.getPropertyValue('font-family');
+click_webpg_name[1].textContent = "Games"; 
+} if (sessionStorage.getItem('clickedScenery') === 'yes3'){
+click_webpg_name[3].style.fontFamily = normalFontCompStyle.getPropertyValue('font-family');
+click_webpg_name[3].textContent = "Scenery"; 
+} if (sessionStorage.getItem('clickedYTVids') === 'yes4'){
+click_webpg_name[4].style.fontFamily = normalFontCompStyle.getPropertyValue('font-family');
+click_webpg_name[4].textContent = "Youtube Videos"; 
+} if (sessionStorage.getItem('clickedQuotes') === 'yes5'){
+click_webpg_name[5].style.fontFamily = normalFontCompStyle.getPropertyValue('font-family');
+click_webpg_name[5].textContent = "Lines from Fiction"; 
+}
+
+}//end of someWebpgNameClicked function
+
+function someWebpgNumbClicked(){
+
+if (sessionStorage.getItem('clickedPg10') === 'yes0'){
+click_webpgNumb[0].style.color = 'darkblue';
+} if (sessionStorage.getItem('clickedPg24') === 'yes1'){
+click_webpgNumb[1].style.color = 'darkblue';
+} if (sessionStorage.getItem('clickedPg37') === 'yes2'){
+click_webpgNumb[2].style.color = 'darkblue';
+} if (sessionStorage.getItem('clickedPg48') === 'yes3'){
+click_webpgNumb[3].style.color = 'darkblue';
+} if (sessionStorage.getItem('clickedPg59') === 'yes4'){
+click_webpgNumb[4].style.color = 'darkblue';
+} if (sessionStorage.getItem('clickedPg66') === 'yes5'){
+click_webpgNumb[5].style.color = 'darkblue';
+}
+
+}//end of someWebpgNumbClicked function
+
+</script>
+
+</body>
+
+
+</html>
+
+
